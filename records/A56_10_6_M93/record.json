@@ -1,0 +1,12 @@
+{
+  "id": "A56_10_6_M93",
+  "n": 56,
+  "d": 10,
+  "w": 6,
+  "prior": 91,
+  "final": 93,
+  "engine": "Defect Archive \u2014 equal-objective basin sharing with time-sliced deep repair",
+  "origin": "The exact A55 M91 certificate was zero-padded to length 56.",
+  "steps": "Pad M91; close and validate M92 with archive repair; share equal-objective basins; time-slice deeper exact exchanges; validate M93.",
+  "improvement": 2
+}

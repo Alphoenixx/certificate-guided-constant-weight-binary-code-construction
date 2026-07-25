@@ -1,0 +1,12 @@
+{
+  "id": "A48_8_5_M103",
+  "n": 48,
+  "d": 8,
+  "w": 5,
+  "prior": 102,
+  "final": 103,
+  "engine": "Seed Factory \u2014 promoted-certificate ladder with elite leave diversification",
+  "origin": "The validated A47 M101 certificate was zero-padded to length 48.",
+  "steps": "Pad A47 M101; close and validate M102; promote it as the sole trusted rung; diversify leave structure and close M103.",
+  "improvement": 1
+}

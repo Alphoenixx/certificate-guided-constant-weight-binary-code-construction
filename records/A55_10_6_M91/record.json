@@ -1,0 +1,12 @@
+{
+  "id": "A55_10_6_M91",
+  "n": 55,
+  "d": 10,
+  "w": 6,
+  "prior": 87,
+  "final": 91,
+  "engine": "Seed Factory \u2014 transversal-design ladder with repeated certificate promotion",
+  "origin": "Deterministic TD(6,9) M87 seed padded by one zero coordinate.",
+  "steps": "Generate/validate M87; execute four one-step searches M87\u2192M88\u2192M89\u2192M90\u2192M91; validate every rung; meet the Johnson upper bound 91.",
+  "improvement": 4
+}

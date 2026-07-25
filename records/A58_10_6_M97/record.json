@@ -1,0 +1,12 @@
+{
+  "id": "A58_10_6_M97",
+  "n": 58,
+  "d": 10,
+  "w": 6,
+  "prior": 95,
+  "final": 97,
+  "engine": "Defect Archive \u2014 equal-objective multi-basin repair with randomized deep exchanges",
+  "origin": "A valid A57 M94 certificate was zero-padded to length 58.",
+  "steps": "Pad M94; independently validate M95 and M96 as promoted rungs; continue archive repair to M97.",
+  "improvement": 2
+}

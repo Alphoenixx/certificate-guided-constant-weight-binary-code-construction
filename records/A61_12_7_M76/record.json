@@ -1,0 +1,12 @@
+{
+  "id": "A61_12_7_M76",
+  "n": 61,
+  "d": 12,
+  "w": 7,
+  "prior": 72,
+  "final": 76,
+  "engine": "Defect Archive \u2014 infeasible-space archiving with randomized enumeration and exact repair",
+  "origin": "The valid A60 M74 code was zero-padded to length 61; this already improved the supplied M72 baseline.",
+  "steps": "Pad M74; search low-conflict M75 states and exact-repair them; validate M75; promote it; repeat to independently validated M76.",
+  "improvement": 4
+}

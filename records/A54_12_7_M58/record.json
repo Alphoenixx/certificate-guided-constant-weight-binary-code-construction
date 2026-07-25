@@ -1,0 +1,12 @@
+{
+  "id": "A54_12_7_M58",
+  "n": 54,
+  "d": 12,
+  "w": 7,
+  "prior": 56,
+  "final": 58,
+  "engine": "Defect Archive \u2014 randomized leave-clique enumeration with diversified exact closure",
+  "origin": "AG(2,7) M56 padded by five zero coordinates; a near-root Seed Factory step first produced M57.",
+  "steps": "Generate/pad M56; obtain M57 by near-root reconstruction; search M58 in infeasible space; randomize leave-clique candidates; delete conflict-aware helpers; solve deeper bounded closure.",
+  "improvement": 2
+}

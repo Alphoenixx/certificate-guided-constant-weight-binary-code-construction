@@ -1,0 +1,178 @@
+[
+  {
+    "id": "A38_8_5_M66",
+    "n": 38,
+    "d": 8,
+    "w": 5,
+    "prior": 65,
+    "final": 66,
+    "engine": "Coordinated Reconstruction Hunter \u2014 heterogeneous shallow, medium, deep, and trade-ejection islands",
+    "origin": "Supplied size-65 certificate; the archive preserves its exact SHA-256 and successful deep-island command.",
+    "steps": "Start at M65; scan leave cliques; delete a bounded set of obstructing blocks; solve the compatible replacement problem; accept the independently valid M66 output."
+  },
+  {
+    "id": "A39_8_5_M68",
+    "n": 39,
+    "d": 8,
+    "w": 5,
+    "prior": 66,
+    "final": 68,
+    "engine": "Seed Factory \u2014 elite-island leave-clique manufacturing with cross-worker reseeding",
+    "origin": "The validated A38 M66 construction was zero-padded to length 39, then used as the M66 rung.",
+    "steps": "Pad M66; manufacture structurally diverse fixed-size elites; close M66\u2192M67; promote the valid M67 certificate; repeat to M68."
+  },
+  {
+    "id": "A44_10_6_M56",
+    "n": 44,
+    "d": 10,
+    "w": 6,
+    "prior": 55,
+    "final": 56,
+    "engine": "Seed Factory \u2014 transversal-design padding with near-root leave scans",
+    "origin": "Deterministic TD(6,7) blocks plus six group lines, padded by two zero coordinates.",
+    "steps": "Generate and validate M55; expose leave structure created by padding; insert one block through bounded ejection/reconstruction; validate M56."
+  },
+  {
+    "id": "A45_10_6_M58",
+    "n": 45,
+    "d": 10,
+    "w": 6,
+    "prior": 57,
+    "final": 58,
+    "engine": "Defect Archive \u2014 stochastic conflict minimization with bounded exact exchange repair",
+    "origin": "Zero-padding of the valid A44 M56 certificate to length 45, followed by an M57 intermediate.",
+    "steps": "Pad M56; obtain and validate M57; search infeasible M58 states; archive low-conflict states; invoke exact repair after deleting conflict owners and helpers."
+  },
+  {
+    "id": "A46_10_6_M60",
+    "n": 46,
+    "d": 10,
+    "w": 6,
+    "prior": 57,
+    "final": 60,
+    "engine": "Defect Archive \u2014 saturation-basin search with focused objective-one closure",
+    "origin": "The A44 design seed was padded to length 46 and extended through M57, M58, and M59.",
+    "steps": "Build the validated ladder to M59; preserve diverse low-defect basins; use conflict-owner replacement and focused exact closure to obtain M60."
+  },
+  {
+    "id": "A47_8_5_M101",
+    "n": 47,
+    "d": 8,
+    "w": 5,
+    "prior": 99,
+    "final": 101,
+    "engine": "Seed Factory \u2014 multi-seed Steiner portfolio with elite promotion",
+    "origin": "Public Zenodo asset 2-45-5-1.des.gz (record 17153238): 1,072 S(2,5,45) designs parsed; 64 diverse M99 seeds formed by two-coordinate zero-padding.",
+    "steps": "Validate all public designs; select 64 diverse seeds; run elite-island M99\u2192M100; validate and promote M100; repeat M100\u2192M101."
+  },
+  {
+    "id": "A48_8_5_M103",
+    "n": 48,
+    "d": 8,
+    "w": 5,
+    "prior": 102,
+    "final": 103,
+    "engine": "Seed Factory \u2014 promoted-certificate ladder with elite leave diversification",
+    "origin": "The validated A47 M101 certificate was zero-padded to length 48.",
+    "steps": "Pad A47 M101; close and validate M102; promote it as the sole trusted rung; diversify leave structure and close M103."
+  },
+  {
+    "id": "A53_12_7_M57",
+    "n": 53,
+    "d": 12,
+    "w": 7,
+    "prior": 56,
+    "final": 57,
+    "engine": "Seed Factory \u2014 affine-plane padding with degree-ordered near-root scans",
+    "origin": "All 56 affine lines of AG(2,7), represented on 49 points and padded by four zero coordinates.",
+    "steps": "Generate AG(2,7); verify pair uniqueness; pad to 53; prioritize high leave-degree roots; perform bounded reconstruction; validate M57."
+  },
+  {
+    "id": "A54_12_7_M58",
+    "n": 54,
+    "d": 12,
+    "w": 7,
+    "prior": 56,
+    "final": 58,
+    "engine": "Defect Archive \u2014 randomized leave-clique enumeration with diversified exact closure",
+    "origin": "AG(2,7) M56 padded by five zero coordinates; a near-root Seed Factory step first produced M57.",
+    "steps": "Generate/pad M56; obtain M57 by near-root reconstruction; search M58 in infeasible space; randomize leave-clique candidates; delete conflict-aware helpers; solve deeper bounded closure."
+  },
+  {
+    "id": "A55_10_6_M91",
+    "n": 55,
+    "d": 10,
+    "w": 6,
+    "prior": 87,
+    "final": 91,
+    "engine": "Seed Factory \u2014 transversal-design ladder with repeated certificate promotion",
+    "origin": "Deterministic TD(6,9) M87 seed padded by one zero coordinate.",
+    "steps": "Generate/validate M87; execute four one-step searches M87\u2192M88\u2192M89\u2192M90\u2192M91; validate every rung; meet the Johnson upper bound 91."
+  },
+  {
+    "id": "A56_10_6_M93",
+    "n": 56,
+    "d": 10,
+    "w": 6,
+    "prior": 91,
+    "final": 93,
+    "engine": "Defect Archive \u2014 equal-objective basin sharing with time-sliced deep repair",
+    "origin": "The exact A55 M91 certificate was zero-padded to length 56.",
+    "steps": "Pad M91; close and validate M92 with archive repair; share equal-objective basins; time-slice deeper exact exchanges; validate M93."
+  },
+  {
+    "id": "A58_10_6_M97",
+    "n": 58,
+    "d": 10,
+    "w": 6,
+    "prior": 95,
+    "final": 97,
+    "engine": "Defect Archive \u2014 equal-objective multi-basin repair with randomized deep exchanges",
+    "origin": "A valid A57 M94 certificate was zero-padded to length 58.",
+    "steps": "Pad M94; independently validate M95 and M96 as promoted rungs; continue archive repair to M97."
+  },
+  {
+    "id": "A59_10_6_M98",
+    "n": 59,
+    "d": 10,
+    "w": 6,
+    "prior": 96,
+    "final": 98,
+    "engine": "Defect Archive \u2014 equal-objective multi-basin repair with randomized deep exchanges",
+    "origin": "The A58 M96 intermediate was zero-padded to length 59.",
+    "steps": "Pad M96; close and validate M97; promote it; continue conflict-archive repair to M98."
+  },
+  {
+    "id": "A60_12_7_M74",
+    "n": 60,
+    "d": 12,
+    "w": 7,
+    "prior": 71,
+    "final": 74,
+    "engine": "Seed Factory \u2014 finite-field transversal design with elite leave reconstruction",
+    "origin": "Deterministic TD(7,8) over GF(8), augmented with seven internal group blocks.",
+    "steps": "Generate/validate M71; reconstruct M72; promote; reconstruct M73; promote; reconstruct and validate M74."
+  },
+  {
+    "id": "A61_12_7_M76",
+    "n": 61,
+    "d": 12,
+    "w": 7,
+    "prior": 72,
+    "final": 76,
+    "engine": "Defect Archive \u2014 infeasible-space archiving with randomized enumeration and exact repair",
+    "origin": "The valid A60 M74 code was zero-padded to length 61; this already improved the supplied M72 baseline.",
+    "steps": "Pad M74; search low-conflict M75 states and exact-repair them; validate M75; promote it; repeat to independently validated M76."
+  },
+  {
+    "id": "A62_14_8_M58",
+    "n": 62,
+    "d": 14,
+    "w": 8,
+    "prior": 57,
+    "final": 58,
+    "engine": "Seed Factory \u2014 projective-plane padding with high-degree near-root reconstruction",
+    "origin": "The 57 lines of PG(2,7), constructed from normalized triples over F7, padded by five zero coordinates.",
+    "steps": "Generate PG(2,7); verify each old pair exactly once; pad to 62; scan near-roots in the induced leave; boundedly eject/reconstruct; validate M58."
+  }
+]

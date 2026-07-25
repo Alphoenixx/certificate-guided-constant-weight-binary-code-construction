@@ -1,0 +1,12 @@
+{
+  "id": "A46_10_6_M60",
+  "n": 46,
+  "d": 10,
+  "w": 6,
+  "prior": 57,
+  "final": 60,
+  "engine": "Defect Archive \u2014 saturation-basin search with focused objective-one closure",
+  "origin": "The A44 design seed was padded to length 46 and extended through M57, M58, and M59.",
+  "steps": "Build the validated ladder to M59; preserve diverse low-defect basins; use conflict-owner replacement and focused exact closure to obtain M60.",
+  "improvement": 3
+}

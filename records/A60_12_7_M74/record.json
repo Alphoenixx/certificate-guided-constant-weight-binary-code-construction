@@ -1,0 +1,12 @@
+{
+  "id": "A60_12_7_M74",
+  "n": 60,
+  "d": 12,
+  "w": 7,
+  "prior": 71,
+  "final": 74,
+  "engine": "Seed Factory \u2014 finite-field transversal design with elite leave reconstruction",
+  "origin": "Deterministic TD(7,8) over GF(8), augmented with seven internal group blocks.",
+  "steps": "Generate/validate M71; reconstruct M72; promote; reconstruct M73; promote; reconstruct and validate M74.",
+  "improvement": 3
+}

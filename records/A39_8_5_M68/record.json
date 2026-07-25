@@ -1,0 +1,12 @@
+{
+  "id": "A39_8_5_M68",
+  "n": 39,
+  "d": 8,
+  "w": 5,
+  "prior": 66,
+  "final": 68,
+  "engine": "Seed Factory \u2014 elite-island leave-clique manufacturing with cross-worker reseeding",
+  "origin": "The validated A38 M66 construction was zero-padded to length 39, then used as the M66 rung.",
+  "steps": "Pad M66; manufacture structurally diverse fixed-size elites; close M66\u2192M67; promote the valid M67 certificate; repeat to M68.",
+  "improvement": 2
+}

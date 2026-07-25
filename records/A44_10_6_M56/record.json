@@ -1,0 +1,12 @@
+{
+  "id": "A44_10_6_M56",
+  "n": 44,
+  "d": 10,
+  "w": 6,
+  "prior": 55,
+  "final": 56,
+  "engine": "Seed Factory \u2014 transversal-design padding with near-root leave scans",
+  "origin": "Deterministic TD(6,7) blocks plus six group lines, padded by two zero coordinates.",
+  "steps": "Generate and validate M55; expose leave structure created by padding; insert one block through bounded ejection/reconstruction; validate M56.",
+  "improvement": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "A59_10_6_M98",
+  "n": 59,
+  "d": 10,
+  "w": 6,
+  "prior": 96,
+  "final": 98,
+  "engine": "Defect Archive \u2014 equal-objective multi-basin repair with randomized deep exchanges",
+  "origin": "The A58 M96 intermediate was zero-padded to length 59.",
+  "steps": "Pad M96; close and validate M97; promote it; continue conflict-archive repair to M98.",
+  "improvement": 2
+}

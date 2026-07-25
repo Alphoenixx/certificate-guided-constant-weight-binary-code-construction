@@ -1,0 +1,12 @@
+{
+  "id": "A53_12_7_M57",
+  "n": 53,
+  "d": 12,
+  "w": 7,
+  "prior": 56,
+  "final": 57,
+  "engine": "Seed Factory \u2014 affine-plane padding with degree-ordered near-root scans",
+  "origin": "All 56 affine lines of AG(2,7), represented on 49 points and padded by four zero coordinates.",
+  "steps": "Generate AG(2,7); verify pair uniqueness; pad to 53; prioritize high leave-degree roots; perform bounded reconstruction; validate M57.",
+  "improvement": 1
+}

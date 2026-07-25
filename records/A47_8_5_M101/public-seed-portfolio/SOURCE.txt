@@ -1,0 +1,3 @@
+Zenodo record: https://zenodo.org/records/17153238
+Asset recorded by the supplied archive: 2-45-5-1.des.gz
+Transformation: append two zero coordinates to each length-45 S(2,5,45) incidence word.

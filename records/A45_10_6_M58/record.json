@@ -1,0 +1,12 @@
+{
+  "id": "A45_10_6_M58",
+  "n": 45,
+  "d": 10,
+  "w": 6,
+  "prior": 57,
+  "final": 58,
+  "engine": "Defect Archive \u2014 stochastic conflict minimization with bounded exact exchange repair",
+  "origin": "Zero-padding of the valid A44 M56 certificate to length 45, followed by an M57 intermediate.",
+  "steps": "Pad M56; obtain and validate M57; search infeasible M58 states; archive low-conflict states; invoke exact repair after deleting conflict owners and helpers.",
+  "improvement": 1
+}

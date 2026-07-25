@@ -1,0 +1,12 @@
+{
+  "id": "A47_8_5_M101",
+  "n": 47,
+  "d": 8,
+  "w": 5,
+  "prior": 99,
+  "final": 101,
+  "engine": "Seed Factory \u2014 multi-seed Steiner portfolio with elite promotion",
+  "origin": "Public Zenodo asset 2-45-5-1.des.gz (record 17153238): 1,072 S(2,5,45) designs parsed; 64 diverse M99 seeds formed by two-coordinate zero-padding.",
+  "steps": "Validate all public designs; select 64 diverse seeds; run elite-island M99\u2192M100; validate and promote M100; repeat M100\u2192M101.",
+  "improvement": 2
+}

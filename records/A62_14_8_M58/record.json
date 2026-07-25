@@ -1,0 +1,12 @@
+{
+  "id": "A62_14_8_M58",
+  "n": 62,
+  "d": 14,
+  "w": 8,
+  "prior": 57,
+  "final": 58,
+  "engine": "Seed Factory \u2014 projective-plane padding with high-degree near-root reconstruction",
+  "origin": "The 57 lines of PG(2,7), constructed from normalized triples over F7, padded by five zero coordinates.",
+  "steps": "Generate PG(2,7); verify each old pair exactly once; pad to 62; scan near-roots in the induced leave; boundedly eject/reconstruct; validate M58.",
+  "improvement": 1
+}
